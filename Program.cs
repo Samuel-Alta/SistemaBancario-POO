@@ -18,7 +18,6 @@ itensTributaveis.Add(meuSeguro);
 
 foreach (ITributavel item in itensTributaveis)
 {
-    Console.WriteLine($"Valor a ser tributado: R${item.CalcularTributo()}");
     Console.WriteLine($"Tributo calculado: {item.CalcularTributo()}");
 }
 
